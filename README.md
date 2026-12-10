@@ -20,7 +20,7 @@ Me gusta construir herramientas, explorar nuevas ideas y combinar código, dise�
 <img src="assets/p3.png" width="33%" alt="Próximo proyecto">
 </p>
 
-<img src="assets/footer.png" width="100%" alt="Lenguajes más usados">
+<img src="assets/footer2.png" width="99%" alt="Lenguajes más usados">
 
 
 
