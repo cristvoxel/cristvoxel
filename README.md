@@ -8,15 +8,12 @@
 Me gusta construir herramientas, explorar nuevas ideas y combinar código, diseño y arte. Este es mi espacio para compartir proyectos y seguir aprendiendo. Actualmente mi centro de atencion es el manejo y arquitectura de la IA para convertirme en ingeniero IA y crear software con mayor rapidez y calidad
 
 <br clear="all">
-<br clear="all">
 
 <p align="center"><img src="assets/skills.png" width="100%" alt="Proyectos recientes"></p>
 
-<br clear="all">
 
 <p align="center"><img src="assets/divider-v31.png" width="100%" alt="Proyectos recientes"></p>
 
-<br clear="all">
 
 <p align="center">
 <a href="https://github.com/cristvoxel/gituby"><img src="assets/p1.png" width="33%" alt="Gituby"></a>
