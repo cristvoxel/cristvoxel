@@ -1,7 +1,7 @@
-<p align="center"><img src="assets/banner.webp" width="100%" alt="Mi espacio creativo"></p>
+<p align="center"><img src="assets/header.png" width="100%" alt="Mi espacio creativo"></p>
 
 
-<img align="right" src="assets/tech-v4.png" width="36%" alt="Tecnologías: C++, Vue, Python, Blender y Git" />
+<img align="right" src="assets/tecnologias.png" width="36%" alt="Tecnologías: C++, Vue, Python, Blender y Git" />
 
 **SOBRE MI !**
 
