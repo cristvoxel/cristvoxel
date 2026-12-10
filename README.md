@@ -25,10 +25,6 @@ Me gusta construir herramientas, explorar nuevas ideas y combinar código, dise�
 
 <br clear="all">
 
-<p align="center">
-  <img src="assets/stats.svg" width="48%" alt="Estadísticas de GitHub">
-  <img src="assets/languages.svg" width="48%" alt="Lenguajes más usados">
-</p>
 
 
 
