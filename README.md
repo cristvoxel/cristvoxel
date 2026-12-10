@@ -2,15 +2,19 @@
   <img src="assets/banner.webp" width="100%" alt="Mi espacio creativo ilustrado">
 </div>
 
-<img align="right" src="assets/technologies.png" width="38%" alt="Tecnologías: C++, Vue, Python, Blender y Git">
+<div>
 
+<img align="right" src="assets/technologies.png" width="38%" alt="Tecnologías: C++, Vue, Python, Blender y Git">
+  
 ## Cristvoxel 🌱
 
 **Desarrollo de software · Creatividad · Open source**
 
 Me gusta construir herramientas, explorar nuevas ideas y combinar código, diseño y arte. Este es mi espacio para compartir proyectos y seguir aprendiendo.
 
-<br clear="all">
+  
+</div>
+
 
 
 <div align="center">
