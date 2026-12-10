@@ -5,9 +5,7 @@
 
 **SOBRE MI !**
 
-Me gusta construir herramientas, explorar nuevas ideas y combinar código, diseño y arte. Este es mi espacio para compartir proyectos y seguir aprendiendo.
-
-Actualmente mi centro de atencion es el manejo y arquitectura de la IA para convertirme en IA Engineer
+Me gusta construir herramientas, explorar nuevas ideas y combinar código, diseño y arte. Este es mi espacio para compartir proyectos y seguir aprendiendo. Actualmente mi centro de atencion es el manejo y arquitectura de la IA para convertirme en IA Engineer
 
 <br clear="all">
 
