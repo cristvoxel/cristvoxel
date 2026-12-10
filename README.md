@@ -20,3 +20,9 @@ Me gusta construir herramientas, explorar nuevas ideas y combinar código, dise�
 <img src="assets/p3.png" width="33%" alt="Próximo proyecto">
 </p>
 
+
+<img
+  src="https://github-readme-stats.vercel.app/api?username=cristvoxel&show_icons=true&hide_border=true&bg_color=00000000&title_color=91ad75&text_color=899b8b&icon_color=bda16c"
+  width="100%"
+  alt="Estadísticas de GitHub"
+/>
