@@ -12,7 +12,11 @@ Me gusta construir herramientas, explorar nuevas ideas y combinar cÃ³digo, diseÃ
 
 <p align="center"><img src="assets/skills.png" width="100%" alt="Proyectos recientes"></p>
 
+<br clear="all">
+
 <p align="center"><img src="assets/divider-v31.png" width="100%" alt="Proyectos recientes"></p>
+
+<br clear="all">
 
 <p align="center">
 <a href="https://github.com/cristvoxel/gituby"><img src="assets/p1.png" width="33%" alt="Gituby"></a>
