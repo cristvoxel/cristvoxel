@@ -19,12 +19,3 @@ Me gusta construir herramientas, explorar nuevas ideas y combinar código, dise�
 <img src="assets/project-3-v3.png" width="31%" alt="Próximo proyecto">
 </p>
 
-<p align="center"><a href="https://github.com/cristvoxel/gituby">Gituby</a> · Próximos proyectos</p>
-
-<p align="center"><img src="assets/stats-title-v3.png" width="30%" alt="Estadísticas"></p>
-
-<p align="center"><a href="https://github.com/cristvoxel?tab=repositories">Repositorios</a> · <a href="https://github.com/cristvoxel?tab=stars">Estrellas</a></p>
-
-<p align="center"><img src="assets/social-title-v3.png" width="30%" alt="Conéctate"></p>
-
-<p align="center"><a href="https://github.com/cristvoxel">GitHub</a></p>
