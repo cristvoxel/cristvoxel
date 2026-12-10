@@ -20,14 +20,7 @@ Me gusta construir herramientas, explorar nuevas ideas y combinar código, dise�
 <img src="assets/p3.png" width="33%" alt="Próximo proyecto">
 </p>
 
-<hr>
+<img src="assets/footer.png" width="100%" alt="Lenguajes más usados">
 
-
-<p align="center">
-  <img src="assets/stats.svg" width="40%" alt="Estadísticas de GitHub">
-  <img src="assets/languages.svg" width="40%" alt="Lenguajes más usados">
-</p>
-
-<p align="center"><img src="assets/footer.png" width="100%" alt=""></p>
 
 
