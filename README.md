@@ -24,8 +24,8 @@ Me gusta construir herramientas, explorar nuevas ideas y combinar código, dise�
 
 
 <p align="center">
-  <img src="assets/stats.svg" width="48%" alt="Estadísticas de GitHub">
-  <img src="assets/languages.svg" width="48%" alt="Lenguajes más usados">
+  <img src="assets/stats.svg" width="50%" alt="Estadísticas de GitHub">
+  <img src="assets/languages.svg" width="50%" alt="Lenguajes más usados">
 </p>
 
 <p align="center"><img src="assets/footer.png" width="65%" alt=""></p>
