@@ -9,9 +9,9 @@ Me gusta construir herramientas, explorar nuevas ideas y combinar código, dise�
 
 <br clear="all">
 
-<p align="center">💻 Desarrollo de software · 🎨 Arte y diseño · 🎮 Experiencias interactivas · 🌱 Open source</p>
+<p align="center"><img src="assets/skills.png" width="100%" alt="Proyectos recientes"></p>
 
-<p align="center"><img src="assets/projects-title-v3.png" width="65%" alt="Proyectos recientes"></p>
+<p align="center"><img src="assets/divider-v3.png" width="65%" alt="Proyectos recientes"></p>
 
 <p align="center">
 <a href="https://github.com/cristvoxel/gituby"><img src="assets/gituby-v3.png" width="31%" alt="Gituby"></a>
