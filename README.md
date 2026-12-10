@@ -1,11 +1,13 @@
 <p align="center"><img src="assets/banner.webp" width="100%" alt="Mi espacio creativo"></p>
 
 
-<img align="right" src="assets/tech-v3.png" width="40%" alt="Tecnologías: C++, Vue, Python, Blender y Git">
+<img align="right" src="assets/tech-v3.png" width="40%" alt="Tecnologías: C++, Vue, Python, Blender y Git" />
 
-**Desarrollo de software · Creatividad · Open source**
+**SOBRE MI !**
 
 Me gusta construir herramientas, explorar nuevas ideas y combinar código, diseño y arte. Este es mi espacio para compartir proyectos y seguir aprendiendo.
+
+Actualmente mi centro de atencion es el manejo y arquitectura de la IA para convertirme en IA Engineer
 
 <br clear="all">
 
